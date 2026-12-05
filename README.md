@@ -30,7 +30,7 @@
 ---
 
 ### 📊 Problem Solving & GitHub Activity
-- **LeetCode:** [leetcode.com/u/YOUR_LEETCODE](https://leetcode.com/u/YOUR_LEETCODE)
+- **LeetCode:** [leetcode.com](https://leetcode.com/u/Dabhi_Keshvi/)
 - **CodeChef:** [codechef.com/users/YOUR_CODECHEF](https://www.codechef.com/users/YOUR_CODECHEF)
 
 <p align="center">
