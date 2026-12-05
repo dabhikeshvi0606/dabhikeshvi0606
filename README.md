@@ -30,8 +30,8 @@
 ---
 
 ### 📊 Problem Solving & GitHub Activity
-- **LeetCode:** [leetcode.com](https://leetcode.com/u/Dabhi_Keshvi/)
-- **CodeChef:** [codechef.com/users/YOUR_CODECHEF](https://www.codechef.com/users/YOUR_CODECHEF)
+- **LeetCode:** [](https://leetcode.com/u/Dabhi_Keshvi/)
+- **CodeChef:** [codechef](https://www.codechef.com/users/u2511cs010031)
 
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE?theme=dark&font=Inter&ext=contest" alt="LeetCode Stats" />
