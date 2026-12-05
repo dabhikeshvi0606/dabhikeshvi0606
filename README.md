@@ -30,11 +30,11 @@
 ---
 
 ### 📊 Problem Solving & GitHub Activity
-- **LeetCode:** [](https://leetcode.com/u/Dabhi_Keshvi/)
-- **CodeChef:** [codechef](https://www.codechef.com/users/u2511cs010031)
+- **LeetCode:** [View my profile](https://leetcode.com/u/Dabhi_Keshvi/)
+- **CodeChef:** [View my profile](https://www.codechef.com/users/u2511cs010031)
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE?theme=dark&font=Inter&ext=contest" alt="LeetCode Stats" />
+  <img src="https://leetcard.jacoblin.cool/Dabhi_Keshvi?theme=dark&font=Inter&ext=contest" alt="LeetCode Stats" />
 </p>
 
 <p align="center">
