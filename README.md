@@ -37,10 +37,6 @@
   <img src="https://leetcard.jacoblin.cool/Dabhi_Keshvi?theme=dark&font=Inter&ext=contest" alt="LeetCode Stats" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dabhikeshvi0606&show_icons=true&theme=tokyonight&hide_border=true" alt="Keshvi's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dabhikeshvi0606&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
 
 ---
 
