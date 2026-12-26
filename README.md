@@ -12,7 +12,7 @@
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | Java (Primary), Python, C++, C, JavaScript, SQL |
-| **Backend & Databases** | Spring Boot, RESTful APIs, MySQL, Express.js |
+| **Backend & Databases** | Spring Boot, MySQL |
 | **Frontend** | React.js, HTML5, CSS3, Bootstrap |
 | **Cloud & Tools** | Google Cloud Platform (GCP), Git, GitHub, VS Code, Vercel |
 
